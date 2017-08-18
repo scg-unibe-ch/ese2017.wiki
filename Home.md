@@ -4,91 +4,21 @@
 * [ESE course page](http://scg.unibe.ch/teaching/ese)
 * Use <a href="https://piazza.com/unibe.ch/fall2016/ese2016/home">Piazza</a> to ask questions and get answers.
 
-## Exercises
-\* Assignment deadline is always on following Tuesday @23:55.
+## Exercise Schedule
 
-<table>
-  <tr>
-    <th>Date</th>
-    <th>Exercise Hour Activity</th>
-    <th>Weekly Assignment *</th>
-  </tr>
-  <tr>
-        <td>Sep 21</td>
-		<td>Introduction + Maven</td> 
-        <td><a href="wiki/Task1:-Getting-started">Getting started</a></td>
-		
-	</tr>
-	<tr>
-		<td>Sep 28</td>
-		<td>MVC and ORM</td>
-		<td><a href="wiki/Task2:-Build-The-App">Build the App</a></td>
-	</tr>
-
-	<tr>
-		<td>Oct 5</td>
-		<td>Requirement Collection</td>
-		<td><a href="wiki/Task3:-Software-Requirement-Specification">SRS</a></td>
-  </tr>
-  <tr>
-		<td>Oct 12</td>
-		<td>Meeting</td>
-		<td>development</td>
-	</tr>
-	<tr>
-		<td>Oct 19</td>
-		<td>Meeting</td>
-		<td>development</td>
-	</tr>
-	<tr>
-		<td>Oct 26</td>
-		<td>Meeting</td>
-		<td>development</td>
-	</tr>
-	<tr>
-		<td>Nov 2</td>
-		<td>Meeting</td>
-		<td>development</td>
-	
-	</tr>
-	<tr>
-		<td>Nov 9</td>
-		<td>Release 2.0</td>
-		<td><a href="wiki/Task4:-Crash-your-opponents">Crash your opponent</a></td>
-	</tr>
-	<tr>
-		<td>Nov 16</td>
-		<td>No Meeting</td>
-                <td><a href="wiki/Task5:-Usability-Test-Design">Design Usability Tests</a></td>
-	</tr>
-	<tr>
-		<td>Nov 23</td>
-		<td>Carry on the usability tests</td>
-		<td>development</td>
-	</tr>
-	<tr>
-		<td>Nov 30</td>
-		<td>Meeting</td>
-		<td>development</td>
-	</tr>
-	<tr>
-		<td>Dec 7</td>
-		<td>Final Meeting</td>
-		<td>Prepare your showcase</td>
-	</tr>
-	<tr>
-		<td>Dec 14</td>
-		<td>Project showcase</td>
-		<td>---</td>
-	</tr>
-	<tr>
-		<td>Dec 21</td>
-		<td>Project showcase</td>
-		<td>---</td>
-	</tr>
-	<tr>
-		<td>Jan 12</td>
-		<td><a href="wiki/Exam">Final Exam</a></td>
-		<td>---</td>
-	</tr>
-</table>
+| Week | Date | Lecture | Exercise Hour Activity | Assignment<br/>deadline is always on following Tuesday @ 23h45 | Project State |
+| ---: | --- | --- | --- | --- | --- |
+| 1 | 20&#x2011;Sep&#x2011;17 | Introduction: The Software Lifecycle | [Spring MVC](slides/1-spring-mvc.pdf), [ORM](slides/1-orm.pdf), [Maven](slides/1-maven.pdf) | [Bootstrap the project](wiki/task-1-bootstrap) | |
+| 2 | 27&#x2011;Sep&#x2011;17 | Requirements Collection | [Project](wiki/project), [SRS](wiki/task-2-srs), [Teamwork](wiki/teamwork), Meetings | [Write a software requirements specification](wiki/task-2-srs) | [kick-off](wiki/project) |
+| 3 | 04&#x2011;Oct&#x2011;17 | Guest lecture: Agile Practices in Industry (Ralph Jocham) | Meetings | | |
+| 4 | 11&#x2011;Oct&#x2011;17 | Responsibility&#x2011;Driven Design | Meetings | | |
+| 5 | 18&#x2011;Oct&#x2011;17 | Modeling Objects and Classes | Meetings | | |
+| 6 | 25&#x2011;Oct&#x2011;17 | Modeling Behaviour | Meetings | [Crash your opponent](wiki/task-3-crash-your-opponent) | [Milestone 1: Penne](wiki/project#penne) |
+| 7 | 01&#x2011;Nov&#x2011;17 | Guest lecture: Software Testing (Manuel Oriol) | Meetings | | |
+| 8 | 08&#x2011;Nov&#x2011;17 | User Interface Design | Meetings | [Make a usability test](wiki/task-3-usability-test) | |
+| 9 | 15&#x2011;Nov&#x2011;17 | Software Quality | Meetings | | |
+| 10 | 22&#x2011;Nov&#x2011;17 | Software Security | Meetings | | [Milestone 2: Sugo](wiki/project#sugo) |
+| 11 | 29&#x2011;Nov&#x2011;17 | Software Metrics | Meetings | | |
+| 12 | 06&#x2011;Dec&#x2011;17 | Guest lecture: Project Management (Jan Hornwall) | Meetings | |
+| 13 | 13&#x2011;Dec&#x2011;17 | Software Architecture; Guest lecture: Software Architecture in practice (Erwann Wernli) | Project presentations, batch 1 | | [Milestone 3: Parmigiano](wiki/project#parmigiano) |
+| 14 | 20&#x2011;Dec&#x2011;17 | Guest lecture: SE in practice — Automated Testing and Continuous Delivery (Marc Hofer) | Project presentations, batch 2 | | |
