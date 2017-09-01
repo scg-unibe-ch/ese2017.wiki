@@ -9,7 +9,7 @@
 | Week | Date | Exercise Hour Activity | Assignment<br/>deadline is always on following Tuesday @ 23h45 | Project State |
 | ---: | --- | --- | --- | --- |
 | 1 | 20&#x2011;Sep&#x2011;17 | [Spring MVC](slides/1-spring-mvc.pdf), [ORM](slides/1-orm.pdf), [Maven](slides/1-maven.pdf) | [Bootstrap the project](wiki/task-1-bootstrap) | |
-| 2 | 27&#x2011;Sep&#x2011;17 | [Project](wiki/project), [SRS](wiki/task-2-srs), [Teamwork](wiki/teamwork), Meetings | [Write a software requirements specification](wiki/task-2-srs) | [kick-off](wiki/project) |
+| 2 | 27&#x2011;Sep&#x2011;17 | [Project](wiki/project), [SRS](wiki/task-2-srs), [Teamwork](wiki/teamwork) | [Write a software requirements specification](wiki/task-2-srs) | [kick-off](wiki/project) |
 | 3 | 04&#x2011;Oct&#x2011;17 | Meetings | | |
 | 4 | 11&#x2011;Oct&#x2011;17 | Meetings | | |
 | 5 | 18&#x2011;Oct&#x2011;17 | Meetings | | |
