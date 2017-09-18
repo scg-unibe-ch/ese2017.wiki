@@ -1,25 +1,27 @@
-Our company has a website for the real estate market. This website has the following features:
-* Users can place an ad for advertising a room in a shared apartment 
-* Users can search for relevant ads in a specific area
-* Users can get exhaustive information about a room (e.g. pictures, location, roommate profiles, ..)
-* Users can quickly send an enquiry to the ad placer 
-* Users can conveniently manage enquiries and organize on-site visits 
-* Users can manage scheduled visits 
-* Users can compile a list of the most promising candidates 
-* Users can bookmark interesting ads
-* Users can subscribe to alerts to be informed about relevant ads
-* And so on ...
+Our company requires a tool to manage our logistics.
+The current situation where we do everything by hand is unbearable.
+We write everything on paper: into calendars, on sheets that we collect in folders, then we give these folders to the drivers in the morning after we have loaded the trucks.
+We need some tool in which our logisticians in our office have an overview of the pending orders.
+The logisticians should be able to prepare tours without having to run around with paper all the time, but do it with a few clicks on the screen.
+The drivers should then see their tours for the next few days on their mobiles.
+We want to manage the same workload with less logisticians, the system should automatically assemble some tours.
+Maybe the system could also track single deliveries instead of whole tours, because sometimes our customers reject our deliveries or they are not available when our truck arrives.
+If the driver could mark the deliveries as successful and unsuccessful while on tour, this would give the logisticians a head start to reschedule the delivery for another day.
+Some tours take longer than expected, we should be able to monitor how much we were off with our estimation, so that we can investigate the odd ones out.
 
-Following the success of our company, we need to expand our market to buying, selling, and renting properties of all types, not only apartments or rooms. Also the UI of the website looks and feels old style and needs to be refurbished into a more elegant and modern shape.
+## Penne
 
-To be more specific, the new requirements include:
-- A user can put an ad to sell properties directly or through an auction.
-- A user can search for properties for sale similarly to the search form for properties for rent
-- A user can create search alerts which notify him about new ads corresponding the search criteria.
-- Extend the search capabilities to cover more filter criteria
-- Different user roles: Premium and Normal
-   - Premium users: get alerts and results early 
-   - Normal users get the results a bit late
-   - The adds of premium user are a bit higher in the result list
+This is the first release where you should concentrate on building a simple but usable core that focusses only on the basic features.
+This does not have to be pretty, but it should serve as a base that you can show your customer to discuss further extensions.
 
-	
+## Sugo
+
+This is what makes the taste:
+In this phase you should implement specialized solutions for special needs.
+At the end of this phase you should have a product that may still not win beauty contests, but it should be a reliable work horse.
+
+## Permigiano
+
+This is the phase where you should smoothen all the edges and maybe add another unique selling point for your product.
+The devil is in the detail.
+Come up with an entertaining presentation, you may be able to convince other customers to buy your product.
