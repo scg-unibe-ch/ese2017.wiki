@@ -30,3 +30,6 @@ Other guides that introduce features that will become relevant in the course of 
 * [Form validation](https://spring.io/guides/gs/validating-form-input/)
 * [MySQL as a database](https://spring.io/guides/gs/accessing-data-mysql/)
 * [Authentication](https://spring.io/guides/gs/securing-web/)
+
+## Dive into Spring MVC (_Recommended_)
+To set up a mysql database we suggest using [xampp](https://www.apachefriends.org/de/index.html). This tool automatically installs a mysql server and provides a [phpmyadmin environment](localhost/phpmyadmin) which allows you to access, create and edit the database.
