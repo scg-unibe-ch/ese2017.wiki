@@ -37,7 +37,7 @@ Notice that the guide [Use JPA to persist data](https://spring.io/guides/gs/acce
 ### Local MySQL server
 To set up a MySQL database we suggest using [XAMPP](https://www.apachefriends.org/de/index.html). This tool automatically installs a MySQL server and provides a PHPMyAdmin GUI at [http://localhost/phpmyadmin](http://localhost/phpmyadmin) which allows you to access, create and edit the database. In the XAMPP control panel, just start the _Apache_ and _MySQL_ modules, then point your browser to [http://localhost/phpmyadmin](http://localhost/phpmyadmin). 
 
-The default user name is _root_ and the default password is none. You shouldn't be asked about that when logging in to PHPMyAdmin, but it's important when you want to connect your application to the database.
+The default user name is _root_ and there is no password. You shouldn't be asked about that when logging in to PHPMyAdmin, but it's important when you want to connect your application to the database, e.g. while completing the MySQL guide.
 
 ### Keeping tables when re-running the project
 Once you have completed the MySQL guide, you may notice that the tables of your database are dropped every time you re-run the project. This is due to the line <code>spring.jpa.hibernate.ddl-auto=create</code> in the <code>application.properties</code> file. If you want your tables to be kept when re-running the project, you can simply change this property from <code>create</code> to <code>update</code>. Like this, Spring will only update the schema when necessary, but it won't drop the tables when starting the application.
