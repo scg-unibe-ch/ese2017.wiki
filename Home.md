@@ -19,7 +19,7 @@ The final grade will be composed from 60% exam + 40% project.
 
 | Week | Date | Exercise Hour Activity | Assignment<br/>deadline is always on following Tuesday @ 23h45 | Project State |
 | ---: | --- | --- | --- | --- |
-| 1 | 20&#x2011;Sep&#x2011;17 | [Spring MVC](slides/1-spring-mvc.pdf), [ORM](slides/1-orm.pdf), [Maven](slides/1-maven.pdf) | [Getting started](wiki/Task-1-Getting-Started) | |
+| 1 | 20&#x2011;Sep&#x2011;17 | [Spring MVC](../slides/1-spring-mvc.pdf), [ORM](../slides/1-orm.pdf), [Maven](../slides/1-maven.pdf) | [Getting started](wiki/Task-1-Getting-Started) | |
 | 2 | 27&#x2011;Sep&#x2011;17 | [Project](wiki/Project-Description), [Teamwork](wiki/Teamwork) | [Write a software requirements specification](wiki/Task-2-Write-An-SRS) | [kick-off](wiki/Project-Description) |
 | 3 | 04&#x2011;Oct&#x2011;17 | Meetings | | |
 | 4 | 11&#x2011;Oct&#x2011;17 | Meetings | | |
