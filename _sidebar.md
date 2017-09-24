@@ -4,3 +4,6 @@ Maven:
 github: 
 * [Troubleshooting SSH issues](http://help.github.com/troubleshooting-ssh/)
 * [Working with remotes](http://help.github.com/remotes/)
+
+Spring
+* [Application skeleton setup guide](Setting-Up-a-Spring-MVC-JPA-Project)
