@@ -32,6 +32,6 @@ During development, you may have to start thinking about forms, authentication a
 * [Validating Form Input](https://spring.io/guides/gs/validating-form-input/)
 * [Handling Form Submission](https://spring.io/guides/gs/handling-form-submission/)
 * [Securing a Web Application](https://spring.io/guides/gs/securing-web/)
-* [Testing the Web Layer](Testing the Web Layer)
+* [Testing the Web Layer](https://spring.io/guides/gs/testing-web/)
 
 Use these guides to extend your existing application, POM, etc. You may already have worked through these guides during the "getting started" assignment.
