@@ -1,5 +1,3 @@
-# Setting Up a Spring MVC JPA project
-
 ## Install Guide
 1. Install [XAMPP](https://www.apachefriends.org/de/download.html)
 2. Start the Apache and MySQL modules
