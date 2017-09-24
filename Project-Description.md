@@ -22,7 +22,7 @@ This is what makes the taste:
 In this phase you should implement specialized solutions for special needs.
 At the end of this phase you should have a product that may still not win beauty contests, but it should be a reliable work horse.
 
-## Permigiano
+## Parmigiano
 
 This is the phase where you should smoothen all the edges and maybe add another unique selling point for your product.
 The devil is in the detail.
