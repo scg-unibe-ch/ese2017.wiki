@@ -9,7 +9,7 @@ Maybe the system could also track single deliveries instead of whole tours, beca
 If the driver could mark the deliveries as successful and unsuccessful while on tour, this would give the logisticians a head start to reschedule the delivery for another day.
 Some tours take longer than expected, we should be able to monitor how much we were off with our estimation, so that we can investigate the odd ones out.
 
-To create a basic skeleton for your application, you can refer to [this guide](wiki/Setting-Up-a-Spring-MVC-JPA-Project).
+To create a basic skeleton for your application, you can refer to [this guide](Setting-Up-a-Spring-MVC-JPA-Project).
 
 ## Penne
 
