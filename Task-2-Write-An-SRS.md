@@ -9,6 +9,10 @@ Note that requirements are likely to change.
 Your customer might change his mind or come up with new requirements.
 The SRS **must be kept up-to-date** and will be graded at the end of the project.
 
+The description of the project can be found [here](wiki/Project-Description).
+Tools that you can use to organize can be found [here](wiki/Teamwork).
+A sample project with Travis CI and Slack integration can be found [here](https://github.com/scg-unibe-ch/ese2017-full-integration).
+
 ## What is the SRS document?
 
 This document contains an exhaustive description of the system that you will maintain. 
