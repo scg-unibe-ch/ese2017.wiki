@@ -9,15 +9,15 @@ Note that requirements are likely to change.
 Your customer might change his mind or come up with new requirements.
 The SRS **must be kept up-to-date** and will be graded at the end of the project.
 
-The description of the project can be found [here](https://github.com/scg-unibe-ch/ese2017/wiki/wiki/Project-Description).
-Tools that you can use to organize can be found [here](https://github.com/scg-unibe-ch/ese2017/wiki/wiki/Teamwork).
+The description of the project can be found [here](https://github.com/scg-unibe-ch/ese2017/wiki/Project-Description).
+Tools that you can use to organize can be found [here](https://github.com/scg-unibe-ch/ese2017/wiki/Teamwork).
 A sample project with Travis CI and Slack integration can be found [here](https://github.com/scg-unibe-ch/ese2017-full-integration).
 
 ## What is the SRS document?
 
 This document contains an exhaustive description of the system that you will maintain. 
 In this phase you need to focus on the needs expressed by your customer, ignoring any detail regarding how you will implement them.
-Read the [requirement document](https://github.com/scg-unibe-ch/ese2017/wiki/wiki/Project-Description) provided by the customer and incorporate the requirements in the SRS.
+Read the [requirement document](https://github.com/scg-unibe-ch/ese2017/wiki/Project-Description) provided by the customer and incorporate the requirements in the SRS.
 Note that the requirements are high level and vague. You need to talk to your customer and clarify things out. Get as much details as possible to remove any ambiguity.
 
 There are many templates that you can use. 
