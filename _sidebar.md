@@ -7,3 +7,4 @@ github:
 
 Spring
 * [Application skeleton setup guide](Setting-Up-a-Spring-MVC-JPA-Project)
+* [Spring security skeleton](https://github.com/scg-unibe-ch/ese2017-full-integration)
